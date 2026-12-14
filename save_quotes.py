@@ -1,6 +1,7 @@
 import yfinance as yf
 # from datetime import datetime, timezone
 
+yf.set_tz_cache_location("/tmp/py-yfinance")
 file_key = f"latest_quotes.csv"
 
 # by enabling this section u need to import datetime ( install library datetime )
