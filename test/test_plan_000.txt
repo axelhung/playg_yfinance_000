@@ -1,0 +1,39 @@
+#!/bin/bash
+
+# ensure NO space after trailing the punctuation mark \\ backlash on in a line
+
+$ mkdir my_project_000
+$ cd my_project_000
+$ python3 -m venv venv
+$ source ./venv/bin/activate ## command differs in Windows Powershell PS1
+$ pip install -r requirements.txt
+$ python3 save_quotes.py
+
+[*********************100%***********************]  10 of 10 completed
+data written to file latest_quotes.csv
+          Ticker  Last_Price
+0     0P000019TO         NaN
+1  0P0000X6L1.NZ         NaN
+2  0P0000XZZE.HK    8.530000
+3  0P0001DWHR.HK   20.660000
+4  0P0001IZOB.HK    7.170000
+5  0P0001N0XG.HK    7.759800
+6  0P0001QUQA.HK   53.290001
+7  0P0001RSU9.HK   11.200000
+8  0P0001SQD8.HK    9.249000
+9  0P00037FG2.SW         NaN
+
+$ ##### ## sample output file 
+$ cat latest_quotes.csv
+
+Ticker,Last_Price
+0P000019TO,
+0P0000X6L1.NZ,
+0P0000XZZE.HK,8.529999732971191
+0P0001DWHR.HK,20.65999984741211
+0P0001IZOB.HK,7.170000076293945
+0P0001N0XG.HK,7.759799957275391
+0P0001QUQA.HK,53.290000915527344
+0P0001RSU9.HK,11.199999809265137
+0P0001SQD8.HK,9.24899959564209
+0P00037FG2.SW,
