@@ -1,0 +1,3 @@
+# pip install -r requirements.txt
+yfinance
+# datetime ## if u want filename to be renamed by date time eg output_2026-12-02T05-19-00Z.csv
